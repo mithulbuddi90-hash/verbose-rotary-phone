@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+        text-align: center;
+        background-color: lightseagreen;
+        color: white;
+
+    }
+    </style>
+
+</head>
+<body>
+    <h1>Operations in JS</h1>
+    <p id="add"></p>
+    <p id="sub"></p>
+    <p id="mul"></p>
+    <p id="div"></p>
+    <p id="int div"></p>
+    <p id="mod"></p>
+    
+    <script>
+        var a = 67
+        var b = 589
+
+        var c = a + b;
+        document.getElementById('add').innerHTML = "Addition=" + c;
+        var d = a - b;
+        document.getElementById('sub').innerHTML = "Subtraction=" + d;
+        var e = a * b;
+        document.getElementById('mul').innerHTML = "Multiplication=" + e;
+        var f = a / b;
+        document.getElementById('div').innerHTML = "Division=" + f;
+        var g = a % b;
+        document.getElementById('mod').innerHTML = "Modulus=" + g;
+        var h = Math.floor(a / b);
+        document.getElementById('int div').innerHTML = "Integer Division=" + h
+    </script>
+
+</body>
+</html>
